@@ -1,0 +1,34 @@
+{
+  "services": {
+    "auth-api": {
+      "replicas": 5,
+      "status": "Running",
+      "last_restarted": null
+    },
+    "payment-svc": {
+      "replicas": 5,
+      "status": "Running",
+      "last_restarted": null
+    },
+    "worker-134": {
+      "replicas": 1,
+      "status": "Running",
+      "last_restarted": "2026-04-12T20:44:45.013Z"
+    },
+    "worker-401": {
+      "replicas": 1,
+      "status": "Running",
+      "last_restarted": "2026-04-13T04:09:03.727Z"
+    },
+    "worker-375": {
+      "replicas": 1,
+      "status": "Running",
+      "last_restarted": "2026-04-13T04:09:09.474Z"
+    },
+    "worker-547": {
+      "replicas": 1,
+      "status": "Running",
+      "last_restarted": "2026-04-13T04:09:30.466Z"
+    }
+  }
+}

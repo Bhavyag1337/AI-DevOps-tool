@@ -1,0 +1,25 @@
+{
+  "services": {
+    "auth-api": {
+      "replicas": 3,
+      "status": "Running",
+      "last_restarted": null
+    },
+    "payment-svc": {
+      "replicas": 2,
+      "status": "Running",
+      "last_restarted": "2026-04-12T20:32:50.808Z"
+    },
+    "inventory-db": {
+      "replicas": 1,
+      "status": "Running",
+      "last_restarted": "2026-04-12T20:33:20.818Z"
+    },
+    "frontend-web": {
+      "replicas": 5,
+      "status": "Running",
+      "last_restarted": null
+    }
+  },
+  "system_alerts": []
+}
